@@ -18,6 +18,10 @@ bb plugin install todo-inline-plan@pavel-plugins
 ## Plugins
 
 - **[Todo Inline Plan](https://github.com/markovpavel32/bb-plugin-todo-inline-plan)** — shows a thread's active to-do plan as a collapsible card at the end of the timeline, and removes it once every task is done.
+- **[Compact Prompt Form](https://github.com/markovpavel32/bb-plugin-prompt-form-compact)** — compact single-line composer by default with smooth auto-collapse when unfocused and empty.
+- **[Recall](https://github.com/markovpavel32/bb-plugin-recall)** — search past visible threads in the current project and open exact source messages.
+- **[Spill](https://github.com/markovpavel32/bb-plugin-spill)** — keeps build/test logs on disk, gives the agent a bounded tail, and opens the full log in BB.
+- **[Unread Threads Highlight](https://github.com/markovpavel32/bb-plugin-unread-threads-highlight)** — marks unread threads in the sidebar and accents project headers with unread threads.
 
 ## Marketplace manifest
 

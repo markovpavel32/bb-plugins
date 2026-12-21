@@ -29,6 +29,78 @@
           "range": "^0.1.0"
         }
       }
+    },
+    {
+      "id": "prompt-form-compact",
+      "displayName": "Compact Prompt Form",
+      "description": "Compact single-line composer by default with smooth auto-collapse when unfocused and empty.",
+      "icon": "Minimize2",
+      "tags": ["composer", "prompt", "compact", "interface"],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-prompt-form-compact.git",
+          "range": "^0.1.0"
+        }
+      }
+    },
+    {
+      "id": "recall",
+      "displayName": "Recall",
+      "description": "Search past visible threads in the current project and open exact source messages.",
+      "icon": "Search",
+      "tags": ["search", "recall", "threads", "history"],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-recall.git",
+          "range": "^0.1.0"
+        }
+      }
+    },
+    {
+      "id": "spill",
+      "displayName": "Spill",
+      "description": "Build/test logs stay on disk: the agent gets an exit code and a bounded tail, the user opens the full log in BB. Short TTL cleanup.",
+      "icon": "FileText",
+      "tags": ["logs", "build", "test", "terminal", "context"],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-spill.git",
+          "range": "^0.1.0"
+        }
+      }
+    },
+    {
+      "id": "unread-threads-highlight",
+      "displayName": "Unread Threads Highlight",
+      "description": "Marks unread threads in the sidebar with a flat tint and a pulsing accent bar, and accents project headers that hold unread threads.",
+      "icon": "BellDot",
+      "tags": ["sidebar", "unread", "threads", "notification"],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-unread-threads-highlight.git",
+          "range": "^0.1.0"
+        }
+      }
     }
   ]
 }
