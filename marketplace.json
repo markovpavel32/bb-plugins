@@ -6,6 +6,29 @@
   "description": "Plugins by Pavel Markov for BB.",
   "plugins": [
     {
+      "id": "pavel-starred-models",
+      "displayName": "Starred Models by Pavel",
+      "description": "Organize favorite models in the BB picker with drag and drop, groups, aliases, remembered reasoning levels and optional quota indicators.",
+      "icon": "Star",
+      "tags": [
+        "models",
+        "favorites",
+        "reasoning",
+        "composer"
+      ],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-starred-models.git",
+          "range": "^2.0.0"
+        }
+      }
+    },
+    {
       "id": "todo-inline-plan",
       "displayName": "Todo Inline Plan",
       "description": "Shows a thread's active to-do plan as a collapsible card at the end of the timeline, and removes it once every task is done.",
