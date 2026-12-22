@@ -21,7 +21,7 @@ Install the theme, sidebar and chat together with `bb plugin install ryadom-clay
 
 - **[Clay Sidebar](https://github.com/markovpavel32/bb-plugin-clay-sidebar)** — Group threads by project, spot unread replies and see your selection immediately while messages load.
 - **[Clay Chat](https://github.com/markovpavel32/bb-plugin-clay-chat)** — Fold the composer while reading and see a loading placeholder when switching between conversations.
-- **[Ryadom Clay Suite](https://github.com/markovpavel32/bb-plugin-ryadom-clay-suite)** — Install Ryadom Clay, Clay Sidebar and Clay Chat together, then choose the theme and thread list in one place.
+- **[Ryadom Clay Suite](https://github.com/markovpavel32/bb-plugin-ryadom-clay-suite)** — Install, update and activate the Ryadom Clay theme, sidebar and chat together.
 
 ## Plugins
 

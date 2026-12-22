@@ -63,7 +63,7 @@
     {
       "id": "ryadom-clay-suite",
       "displayName": "Ryadom Clay Suite",
-      "description": "Install Ryadom Clay, Clay Sidebar and Clay Chat together, then choose the theme and thread list in one place.",
+      "description": "Install, update and activate the Ryadom Clay theme, sidebar and chat together.",
       "icon": "Layers",
       "tags": [
         "clay",
@@ -79,7 +79,7 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay-suite.git",
-          "range": "^0.1.0"
+          "range": "^0.1.1"
         }
       }
     },
