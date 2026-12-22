@@ -15,6 +15,14 @@ bb plugin search todo
 bb plugin install todo-inline-plan@pavel-plugins
 ```
 
+## Clay collection
+
+Install the theme, sidebar and chat together with `bb plugin install ryadom-clay-suite@pavel-plugins`. Suite keeps existing installations. Disable Space Scope, Compact Prompt Form and Unread Threads Highlight before switching to the combined plugins.
+
+- **[Clay Sidebar](https://github.com/markovpavel32/bb-plugin-clay-sidebar)** — Group threads by project, spot unread replies and see your selection immediately while messages load.
+- **[Clay Chat](https://github.com/markovpavel32/bb-plugin-clay-chat)** — Fold the composer while reading and see a loading placeholder when switching between conversations.
+- **[Ryadom Clay Suite](https://github.com/markovpavel32/bb-plugin-ryadom-clay-suite)** — Install Ryadom Clay, Clay Sidebar and Clay Chat together, then choose the theme and thread list in one place.
+
 ## Plugins
 
 - **[Ryadom Clay](https://github.com/markovpavel32/bb-plugin-ryadom-clay)** — warm light and dark theme with clay accents, a compact sidebar and styled conversation cards.

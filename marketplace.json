@@ -12,7 +12,76 @@
       "icon": "Palette",
       "tags": ["theme", "appearance", "light", "dark"],
       "author": { "name": "Pavel Markov", "github": "markovpavel32", "url": "https://github.com/markovpavel32" },
-      "source": { "git": { "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay.git", "range": "^1.0.0" } }
+      "source": { "git": { "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay.git", "range": "^1.1.1" } }
+    },
+    {
+      "id": "clay-sidebar",
+      "displayName": "Clay Sidebar",
+      "description": "Group threads by project, spot unread replies and see your selection immediately while messages load.",
+      "icon": "PanelLeft",
+      "tags": [
+        "sidebar",
+        "threads",
+        "inbox",
+        "spaces"
+      ],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-clay-sidebar.git",
+          "range": "^0.4.0"
+        }
+      }
+    },
+    {
+      "id": "clay-chat",
+      "displayName": "Clay Chat",
+      "description": "Fold the composer while reading and see a loading placeholder when switching between conversations.",
+      "icon": "Minimize2",
+      "tags": [
+        "chat",
+        "composer",
+        "threads",
+        "loading"
+      ],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-clay-chat.git",
+          "range": "^0.1.0"
+        }
+      }
+    },
+    {
+      "id": "ryadom-clay-suite",
+      "displayName": "Ryadom Clay Suite",
+      "description": "Install Ryadom Clay, Clay Sidebar and Clay Chat together, then choose the theme and thread list in one place.",
+      "icon": "Layers",
+      "tags": [
+        "clay",
+        "theme",
+        "sidebar",
+        "composer"
+      ],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay-suite.git",
+          "range": "^0.1.0"
+        }
+      }
     },
     {
       "id": "pavel-starred-models",
