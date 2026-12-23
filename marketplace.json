@@ -17,7 +17,7 @@
     {
       "id": "clay-sidebar",
       "displayName": "Clay Sidebar",
-      "description": "Group threads by project, spot unread replies and see your selection immediately while messages load.",
+      "description": "Group threads by project, spot unread replies and follow compact child threads on mobile.",
       "icon": "PanelLeft",
       "tags": [
         "sidebar",
@@ -33,7 +33,7 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-clay-sidebar.git",
-          "range": "^0.4.0"
+          "range": "^0.4.1"
         }
       }
     },
