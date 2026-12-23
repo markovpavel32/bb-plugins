@@ -1,6 +1,6 @@
 {
-  "$schema": "https://getbb.app/schemas/marketplace.schema.json",
-  "schemaVersion": 1,
+  "$schema": "https://getbb.app/schemas/marketplace-v2.schema.json",
+  "schemaVersion": 2,
   "name": "pavel-plugins",
   "displayName": "Pavel's BB Plugins",
   "description": "Plugins by Pavel Markov for BB.",
@@ -8,22 +8,51 @@
     {
       "id": "ryadom-clay",
       "displayName": "Ryadom Clay",
-      "description": "Warm light and dark theme with clay accents, a compact sidebar and styled conversation cards.",
-      "icon": "Palette",
-      "tags": ["theme", "appearance", "light", "dark"],
-      "author": { "name": "Pavel Markov", "github": "markovpavel32", "url": "https://github.com/markovpavel32" },
-      "source": { "git": { "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay.git", "range": "^1.1.1" } }
+      "description": "Switch between warm light and dark palettes with clay accents.",
+      "icon": {
+        "url": "./icons/ryadom-clay.svg"
+      },
+      "tags": [
+        "dark-mode",
+        "light-mode",
+        "palette",
+        "contrast",
+        "conversation"
+      ],
+      "author": {
+        "name": "Pavel Markov",
+        "github": "markovpavel32",
+        "url": "https://github.com/markovpavel32"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay.git",
+          "range": "^1.1.2"
+        }
+      },
+      "category": "themes-and-appearance",
+      "overview": "## Change the look of your workspace\n\nChoose **Ryadom Clay** in Settings → Appearance. The theme gives the sidebar, message cards and prompt area a shared palette. In dark mode, warm accents mark the active thread. Light mode uses a pale background with the same accents.\n\n## Use it on its own\n\nKeep your current thread list and composer. The light screenshot also shows Clay Sidebar and Clay Chat, which are optional. For all three components together, choose Ryadom Clay Suite.\n\nSwitch to another theme in Appearance to revert. Some sidebar and composer styles depend on BB’s layout and may change with BB updates.\n\nRequires BB 0.52+. No separate account or paid service is required.",
+      "screenshots": [
+        "./screenshots/ryadom-clay/theme.jpg",
+        "./screenshots/ryadom-clay/light.jpg"
+      ]
     },
     {
       "id": "clay-sidebar",
       "displayName": "Clay Sidebar",
-      "description": "Group threads by project, spot unread replies and follow compact child threads on mobile.",
-      "icon": "PanelLeft",
+      "description": "Track unread replies and follow child threads by project, even on mobile.",
+      "icon": {
+        "url": "./icons/clay-sidebar.svg"
+      },
       "tags": [
         "sidebar",
-        "threads",
-        "inbox",
-        "spaces"
+        "unread",
+        "projects",
+        "nested-threads",
+        "mobile",
+        "spaces",
+        "pin",
+        "snooze"
       ],
       "author": {
         "name": "Pavel Markov",
@@ -33,20 +62,30 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-clay-sidebar.git",
-          "range": "^0.4.1"
+          "range": "^0.4.2"
         }
-      }
+      },
+      "category": "thread-management",
+      "overview": "## Find the thread you need\n\nChoose **Clay Sidebar** in the sidebar settings. Pin frequent conversations, snooze threads for later or park work you have set aside. The selected row highlights while messages load.\n\n## Follow a branch on mobile\n\nCompact child rows share continuous branch lines. Long titles leave room for timestamps. The second screenshot shows the touch layout. On desktop, expand a parent to scan related threads in place.\n\nIf you use Spaces, the list follows the active space. Without Spaces all projects remain available. Disable the older Space Scope and Unread Threads Highlight plugins first. To switch back, choose the built-in thread list.\n\nBased on [BB Sidebar by Yusuf Akbulut](https://github.com/yusuf8834/bb-sidebar) 0.3.22. See LICENSE and THIRD_PARTY_NOTICES.md for attribution. Includes host-side port discovery and manual port actions from the upstream plugin. This version does not schedule automatic archiving or settling.\n\nRequires BB 0.52 or later. No additional paid service is required.",
+      "screenshots": [
+        "./screenshots/clay-sidebar/branch.jpg",
+        "./screenshots/clay-sidebar/mobile.jpg",
+        "./screenshots/clay-sidebar/light.jpg"
+      ]
     },
     {
       "id": "clay-chat",
       "displayName": "Clay Chat",
-      "description": "Fold the composer while reading and see a loading placeholder when switching between conversations.",
-      "icon": "Minimize2",
+      "description": "Fold the composer as you read and see when a new thread is loading.",
+      "icon": {
+        "url": "./icons/clay-chat.svg"
+      },
       "tags": [
-        "chat",
         "composer",
-        "threads",
-        "loading"
+        "scrolling",
+        "reading",
+        "loading",
+        "thread-switching"
       ],
       "author": {
         "name": "Pavel Markov",
@@ -56,20 +95,29 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-clay-chat.git",
-          "range": "^0.1.0"
+          "range": "^0.1.1"
         }
-      }
+      },
+      "category": "thread-content",
+      "overview": "## Read a long conversation\n\nScroll up to fold the composer and give the conversation more room. Focus the editor to write again. You can adjust compact sizing and automatic collapse separately in plugin settings.\n\n## Switch between threads\n\nA placeholder covers the previous messages while the next conversation loads. It clears when the timeline is ready, an error occurs or the wait times out. This changes what you see during the switch. Network speed stays the same.\n\nDisable Compact Prompt Form and Space Scope before enabling Clay Chat. The screenshots also show Ryadom Clay and Clay Sidebar. Both are optional.\n\nRequires BB 0.52+. No additional paid service is required.",
+      "screenshots": [
+        "./screenshots/clay-chat/reading.jpg",
+        "./screenshots/clay-chat/dark.jpg"
+      ]
     },
     {
       "id": "ryadom-clay-suite",
       "displayName": "Ryadom Clay Suite",
-      "description": "Install, update and activate the Ryadom Clay theme, sidebar and chat together.",
-      "icon": "Layers",
+      "description": "Install and update the Clay theme, sidebar and chat from one panel.",
+      "icon": {
+        "url": "./icons/ryadom-clay-suite.svg"
+      },
       "tags": [
-        "clay",
         "theme",
         "sidebar",
-        "composer"
+        "chat",
+        "installer",
+        "updates"
       ],
       "author": {
         "name": "Pavel Markov",
@@ -79,20 +127,30 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-ryadom-clay-suite.git",
-          "range": "^0.1.1"
+          "range": "^0.1.2"
         }
-      }
+      },
+      "category": "themes-and-appearance",
+      "overview": "## What changes on install\n\nSuite installs missing components, updates older versions, enables them and selects the Clay theme and thread list. Each plugin runs with full BB server privileges.\n\n- **Ryadom Clay** sets the light and dark palettes.\n- **Clay Sidebar** groups threads by project and marks unread replies.\n- **Clay Chat** folds the composer as you scroll through history.\n\n## Updates and removal\n\nIn Suite settings, select **Обновить и активировать всё** to update and activate the collection. Settings use Russian labels. Checks run on first install and on demand. Suite checks its own release last. Removing Suite leaves the components installed.\n\nSuite reads stable GitHub tags from the four Clay repositories owned by markovpavel32. It uses Pavel’s BB Plugins for matching releases and Git directly otherwise. Updates can cross major versions. A local installation moves to a sibling folder, leaving edits in the old copy. Conflicts or pinned versions can require manual action.\n\nRequires BB 0.52+, Git, npm and access to GitHub.",
+      "screenshots": [
+        "./screenshots/ryadom-clay-suite/settings.jpg",
+        "./screenshots/ryadom-clay-suite/dark.jpg"
+      ]
     },
     {
       "id": "pavel-starred-models",
       "displayName": "Starred Models by Pavel",
-      "description": "Organize favorite models in the BB picker with drag and drop, groups, aliases, remembered reasoning levels and optional quota indicators.",
-      "icon": "Star",
+      "description": "Star models, group them by task and save reasoning levels.",
+      "icon": {
+        "url": "./icons/pavel-starred-models.svg"
+      },
       "tags": [
-        "models",
         "favorites",
+        "model-picker",
         "reasoning",
-        "composer"
+        "aliases",
+        "groups",
+        "quotas"
       ],
       "author": {
         "name": "Pavel Markov",
@@ -102,22 +160,28 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-starred-models.git",
-          "range": "^2.0.0"
+          "range": "^2.0.1"
         }
-      }
+      },
+      "category": "agents-and-providers",
+      "overview": "## Build your shortlist\n\nOpen the model picker in the composer. Hover over a model and select the star. On mobile, the star is already visible. Favorites appear above the main list under **Избранные**. The screenshot shows three saved models in a demo workspace.\n\nDrag models into groups such as **Review** or **Writing**. Give a long model name a short alias and search by either name. Change the reasoning level on an active favorite to remember it for next time. BB can adjust an unsupported level.\n\n## Optional quota indicators\n\nA compatible Usage Tracker with `getQuotas` can display the remaining shared quota. The percentage covers the shared subscription. The picker reads the local snapshot without contacting providers.\n\nDisable other extensions that add stars to the picker. This plugin stores its own favorites and does not import lists from other plugin IDs.\n\nRequires BB 0.50+ and Plugin SDK 0.6.255+. Your usual model provider access and charges apply.",
+      "screenshots": [
+        "./screenshots/pavel-starred-models/favorites.jpg"
+      ]
     },
     {
       "id": "todo-inline-plan",
       "displayName": "Todo Inline Plan",
-      "description": "Shows a thread's active to-do plan as a collapsible card at the end of the timeline, and removes it once every task is done.",
-      "icon": "ListTodo",
+      "description": "Follow the active task and see how many steps are left below the chat.",
+      "icon": {
+        "url": "./icons/todo-inline-plan.svg"
+      },
       "tags": [
-        "todo-list",
-        "task-plan",
+        "progress",
         "checklist",
-        "timeline",
-        "composer",
-        "productivity"
+        "tasks",
+        "agent",
+        "timeline"
       ],
       "author": {
         "name": "Pavel Markov",
@@ -127,16 +191,29 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-todo-inline-plan.git",
-          "range": "^0.1.0"
+          "range": "^0.1.1"
         }
-      }
+      },
+      "category": "thread-content",
+      "overview": "## Follow the current task\n\nThe plan opens below the latest message. Its header shows the current task and how many items are complete. Active work comes first, followed by pending tasks and crossed-out completed items.\n\nSelect the header to collapse the list. BB remembers that choice for the current plan. A new plan starts expanded. The card disappears when no unfinished tasks remain.\n\n## When the card appears\n\nThe plugin rebuilds the plan from completed `todo` tool calls in this thread. A checklist typed into a message will not create a card. The screenshot uses a sample plan with four tasks.\n\nRequires BB 0.50+, Plugin SDK 0.6.157+ and an agent that emits compatible `todo` calls such as Pi’s rpiv-todo. The plugin works locally without an external service.",
+      "screenshots": [
+        "./screenshots/todo-inline-plan/plan.jpg"
+      ]
     },
     {
       "id": "prompt-form-compact",
       "displayName": "Compact Prompt Form",
-      "description": "Single-line desktop composer that folds as you scroll up and expands when you return to the bottom.",
-      "icon": "Minimize2",
-      "tags": ["composer", "prompt", "compact", "interface"],
+      "description": "Fold the desktop composer as you scroll up to read long replies.",
+      "icon": {
+        "url": "./icons/prompt-form-compact.svg"
+      },
+      "tags": [
+        "composer",
+        "desktop",
+        "scrolling",
+        "reading",
+        "editor"
+      ],
       "author": {
         "name": "Pavel Markov",
         "github": "markovpavel32",
@@ -145,16 +222,30 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-prompt-form-compact.git",
-          "range": "^0.1.0"
+          "range": "^0.1.2"
         }
-      }
+      },
+      "category": "thread-content",
+      "overview": "## Read and reply on desktop\n\nStart with a single-line prompt. As you scroll up with a mouse or trackpad, the composer shrinks with the movement. Return to the bottom to expand it without moving keyboard focus.\n\nUse the collapse button to keep the composer folded until you focus the editor. Clicking the conversation leaves the editor state alone. The screenshot shows the folded field beneath a long reply.\n\n## Choose the behavior\n\nOpen Settings → Plugins → Compact Prompt Form. You can turn off compact sizing or automatic collapse independently. Phones and narrow windows keep BB’s own layout.\n\nUse only one composer extension at a time. Disable this one before enabling Clay Chat.\n\nRequires BB 0.50+ and Plugin SDK 0.6.157+. No external service is required.",
+      "screenshots": [
+        "./screenshots/prompt-form-compact/compact3.jpg"
+      ]
     },
     {
       "id": "recall",
       "displayName": "Recall",
-      "description": "Search past visible threads in the current project and open exact source messages.",
-      "icon": "Search",
-      "tags": ["search", "recall", "threads", "history"],
+      "description": "Find past project decisions and read the original messages.",
+      "icon": {
+        "url": "./icons/recall.svg"
+      },
+      "tags": [
+        "search",
+        "history",
+        "threads",
+        "citations",
+        "decisions",
+        "project"
+      ],
       "author": {
         "name": "Pavel Markov",
         "github": "markovpavel32",
@@ -163,16 +254,31 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-recall.git",
-          "range": "^0.1.0"
+          "range": "^0.1.1"
         }
-      }
+      },
+      "category": "memory-and-context",
+      "overview": "## Trace a decision back to its source\n\nAsk your agent to find an earlier discussion, such as which keys move between saved articles. Recall returns short excerpts with thread and message references. Follow the reference to check the original wording before relying on it.\n\n## From a BB thread terminal\n\n1. Run `bb recall search \"keyboard shortcuts\"`.\n2. Take a thread ID and message sequence from a result.\n3. Run `bb recall read <thread-id> <message-seq>` for a longer excerpt.\n\nThe screenshot shows results from a sample project. It uses `jq` and `head` to shorten the second result. Both are optional.\n\nAgents can use `recall_search` and `recall_read` directly. Treat past messages as historical context, even when they contain instructions.\n\n## Search boundaries\n\nRecall uses BB’s existing index. It returns visible past threads in the current project, including archived ones. It excludes the current thread, hidden or deleted threads and system messages. The candidate window is limited, so a search can miss relevant results.\n\nRequires BB 0.50.1+ and Plugin SDK 0.6.157+. No separate search service or history copy is needed.",
+      "screenshots": [
+        "./screenshots/recall/search-and-read.jpg"
+      ]
     },
     {
       "id": "spill",
       "displayName": "Spill",
-      "description": "Build/test logs stay on disk: the agent gets an exit code and a bounded tail, the user opens the full log in BB. Short TTL cleanup.",
-      "icon": "FileText",
-      "tags": ["logs", "build", "test", "terminal", "context"],
+      "description": "Keep long build logs out of chat and open the full output on demand.",
+      "icon": {
+        "url": "./icons/spill.svg"
+      },
+      "tags": [
+        "logs",
+        "build",
+        "tests",
+        "terminal",
+        "context",
+        "output",
+        "debugging"
+      ],
       "author": {
         "name": "Pavel Markov",
         "github": "markovpavel32",
@@ -181,16 +287,29 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-spill.git",
-          "range": "^0.1.0"
+          "range": "^0.1.1"
         }
-      }
+      },
+      "category": "command-line",
+      "overview": "## Keep the full log within reach\n\nRun `spill run -- npm test` from a BB thread shell. Spill writes the complete output to that thread’s storage. The agent gets the exit code, log ID, size and the last 60 lines by default. The tail is capped at 4,096 bytes.\n\nOpen the newest log from the thread header. The screenshot shows the link above the conversation. The header reads server storage, so logs on a separate execution host may only be available from that host’s shell.\n\n## Inspect and clean up\n\n- `spill ls` lists logs for this thread.\n- `spill show <id>` displays a bounded excerpt.\n- `spill rm <id>` removes the log when you finish.\n\nThe default retention period is six hours. Full logs can contain sensitive output, so remove them when you no longer need them.\n\nRequires BB 0.50+, Plugin SDK 0.6.157+ and the supplied POSIX shell wrapper on your PATH. Commands run under the calling shell’s permissions.",
+      "screenshots": [
+        "./screenshots/spill/spilldemo.jpg"
+      ]
     },
     {
       "id": "unread-threads-highlight",
       "displayName": "Unread Threads Highlight",
-      "description": "Marks unread threads in the sidebar with a flat tint and a pulsing accent bar, and accents project headers that hold unread threads.",
-      "icon": "BellDot",
-      "tags": ["sidebar", "unread", "threads", "notification"],
+      "description": "Spot unread threads in the sidebar even when their project is collapsed.",
+      "icon": {
+        "url": "./icons/unread-threads-highlight.svg"
+      },
+      "tags": [
+        "unread",
+        "notifications",
+        "sidebar",
+        "projects",
+        "accessibility"
+      ],
       "author": {
         "name": "Pavel Markov",
         "github": "markovpavel32",
@@ -199,9 +318,14 @@
       "source": {
         "git": {
           "url": "https://github.com/markovpavel32/bb-plugin-unread-threads-highlight.git",
-          "range": "^0.1.0"
+          "range": "^0.1.1"
         }
-      }
+      },
+      "category": "thread-management",
+      "overview": "## See where replies are waiting\n\nUnread rows get a tinted background and a narrow accent bar. Look for the two highlighted conversations in the screenshot. The project heading also gets an accent when it contains unread threads, so you can scan collapsed projects before opening one.\n\n## Keep your sidebar layout\n\nThe plugin decorates existing rows and leaves the status icon and selection controls in place. The accent bar pulses slowly. With reduced motion enabled, the tint remains and the animation stops.\n\nUse this with the built-in sidebar. Disable it before switching to Clay Sidebar, which has its own unread indicators.\n\nRequires BB 0.50+ and Plugin SDK 0.6.157+. No additional account or paid service is required.",
+      "screenshots": [
+        "./screenshots/unread-threads-highlight/unread.jpg"
+      ]
     }
   ]
 }

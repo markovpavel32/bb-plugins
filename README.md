@@ -35,4 +35,4 @@ Install the theme, sidebar and chat together with `bb plugin install ryadom-clay
 
 ## Marketplace manifest
 
-The catalog lives in [`marketplace.json`](./marketplace.json) and follows the [BB marketplace schema](https://getbb.app/schemas/marketplace.schema.json). Each entry points at a plugin's GitHub repository and a semver range over its `vX.Y.Z` release tags.
+The catalog lives in [`marketplace.json`](./marketplace.json) and follows the [BB marketplace schema](https://getbb.app/schemas/marketplace-v2.schema.json). Each entry points at a plugin's GitHub repository and a semver range over its `vX.Y.Z` release tags.
